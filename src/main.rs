@@ -644,7 +644,7 @@ fn build_egui_ui(ui: &mut egui::Ui, state: &BilliardsState) {
     let ctx: &egui::Context = ui.ctx();
     let mut style_ctx: egui::Style = (*ctx.global_style()).clone();
     style_ctx.visuals.window_fill = egui::Color32::from_rgba_premultiplied(8, 10, 20, 235);
-    style_ctx.visuals.window_stroke = egui::Stroke::new(1.0, egui::Color32::from_rgb(40, 70, 120));
+    style_ctx.visuals.window_stroke = egui::Stroke::new(1.0_f32, egui::Color32::from_rgb(40, 70, 120));
     ctx.set_global_style(style_ctx);
 
     // Create UI window
